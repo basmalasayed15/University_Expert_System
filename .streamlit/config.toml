@@ -1,0 +1,7 @@
+# Keep primaryColor equal to modules/theme.py -> ACTIVE["primary"] (a unit test checks this).
+[theme]
+base = "light"
+primaryColor = "#0f766e"
+backgroundColor = "#f4f8f7"
+secondaryBackgroundColor = "#e6f4f1"
+textColor = "#1f2d2b"
